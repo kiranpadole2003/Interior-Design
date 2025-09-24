@@ -1,0 +1,31 @@
+/* Default transparent navbar at top */
+.navbar-top {
+  background: transparent;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.navbar-top .nav-link-custom {
+  color: #fff !important;
+}
+
+.navbar-top .brand {
+  color: #fff !important;
+}
+
+/* Navbar when scrolled */
+.navbar-scrolled {
+  background: #fff !important;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.navbar-scrolled .nav-link-custom {
+  color: #333 !important;
+}
+
+.navbar-scrolled .brand {
+  color: #000 !important;
+}
+
+.navbar .nav-link-custom:hover {
+  color: #f8b400 !important; /* golden hover */
+}
