@@ -17,7 +17,17 @@ export default function Services() {
       className={`py-6 ${theme === 'dark' ? 'bg-black text-white' : 'bg-light text-dark'}`}
     >
       <div className="container">
-        <h2 className="text-center mb-4">Our Services</h2>
+        {/* Heading with extra top margin */}
+        <h2
+          className="text-center fw-bold mb-4 mt-5"
+          style={{
+            color: theme === 'dark' ? '#f5f5f5' : '#212529',
+          }}
+        >
+          Our Services
+        </h2>
+
+        {/* Service Cards */}
         <div className="row g-4">
           {services.map((s) => (
             <div className="col-md-4" key={s.id}>
